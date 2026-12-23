@@ -1,6 +1,6 @@
 services:
   checkout-fe:
-    image: node:26.13.1-bookworm-slim
+    image: node:26.15.0-bookworm-slim
     working_dir: /app
     volumes:
       - .:/app

@@ -112,7 +112,7 @@
 import { ref, computed } from 'vue';
 
 // local scope
-import { LocalScope } from '@allindevelopers/vue-local-scope';
+import { LocalScope } from '@all1ndev/vue-local-scope';
 
 // stores
 import usePurchaseOrderStore from '@/stores/purchaseOrder';
